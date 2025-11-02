@@ -1,0 +1,67 @@
+aside {
+  width: 250px;
+  height: 100vh;
+  background: #062042; /* deep navy */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+aside div:first-child {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+aside h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+aside p {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+nav li:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+nav li.active {
+  background: #f1c232; /* yellow active color */
+  color: black;
+  font-weight: bold;
+}
+
+nav li svg {
+  font-size: 20px;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.logo img {
+  width: 120px;     /* adjust based on your design */
+  height: auto;
+}
